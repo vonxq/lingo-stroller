@@ -1,0 +1,12 @@
+---
+alwaysApply: true
+---
+
+1. 一个文件不要超过800行，多了要拆分组件
+2. 修改完代码必须要通过编译没有错误才算完成。
+3. 每次修改完要commit代码，commit信息要清晰明了，不要出现commit信息为空的情况。
+5. 所有Modal都必须使用 `@/components/common/Modal` 封装好的组件，不要直接使用 react-native 的 Modal。
+6. 可复用的UI组件应放在 `components/common/` 目录下，并在 `index.ts` 中导出。
+7. 业务组件放在对应的功能目录下，如 `components/explore/`、`components/sync/` 等。
+8. 一个文件里只允许存在一个组件，不要出现多个组件的情况，多个组件拆分文件。
+
